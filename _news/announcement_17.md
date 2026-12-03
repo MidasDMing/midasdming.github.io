@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2024-5-10 07:59:00-0400
-title: Code for our method <b>&#34;Transferable Structural Sparse Adversarial Attack Via Exact Group Sparsity Training (CVPR 2024)&#34;</b> is released!
+title: Code for our method <b>&#34;Transferable Structural Sparse Adversarial Attack Via Exact Group Sparsity Training (CVPR'24)&#34;</b> is released!
 inline: false
 related_posts: false
 ---
